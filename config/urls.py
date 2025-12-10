@@ -16,7 +16,9 @@ Including another URLconf
 """
 from django.contrib import admin
 from django.urls import path
+from products.views import products_page
 
 urlpatterns = [
     path('admin/', admin.site.urls),
+    path('', products_page,name="products_page"),
 ]

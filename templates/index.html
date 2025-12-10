@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Auto Parts Shop Homepage</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#ec1313",
+                        "background-light": "#f8f6f6",
+                        "background-dark": "#111111",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings:
+            'FILL' 0,
+            'wght' 400,
+            'GRAD' 0,
+            'opsz' 24
+        }
+    </style>
+</head>
+<body class="font-display bg-background-light dark:bg-background-dark">
+<div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
+<!-- TopNavBar -->
+<header class="sticky top-0 z-50 flex items-center justify-center border-b border-white/10 bg-background-dark/80 px-4 py-3 backdrop-blur-sm">
+<div class="flex w-full max-w-7xl items-center justify-between">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary" style="font-size: 28px;">
+                        directions_car
+                    </span>
+<h2 class="text-white text-lg font-bold">Auto Parts Shop</h2>
+</div>
+<nav class="hidden items-center gap-8 md:flex">
+<a class="text-white/80 hover:text-white text-sm font-medium transition-colors" href="#">Home</a>
+<a class="text-white/80 hover:text-white text-sm font-medium transition-colors" href="#">Shop By Part</a>
+<a class="text-white/80 hover:text-white text-sm font-medium transition-colors" href="#">Shop By Brand</a>
+<a class="text-white/80 hover:text-white text-sm font-medium transition-colors" href="#">Contact</a>
+</nav>
+<div class="flex items-center gap-3">
+<button class="flex h-10 w-10 cursor-pointer items-center justify-center overflow-hidden rounded-lg bg-white/10 text-white/80 hover:bg-white/20 hover:text-white transition-colors">
+<span class="material-symbols-outlined">
+                            shopping_cart
+                        </span>
+</button>
+<button class="flex h-10 w-10 cursor-pointer items-center justify-center overflow-hidden rounded-lg bg-white/10 text-white/80 hover:bg-white/20 hover:text-white transition-colors">
+<span class="material-symbols-outlined">
+                            person
+                        </span>
+</button>
+</div>
+</div>
+</header>
+<main class="flex flex-1 flex-col items-center">
+<div class="w-full max-w-7xl px-4">
+<!-- HeroSection -->
+<section class="mt-8">
+<div class="relative flex min-h-[480px] w-full flex-col items-start justify-end overflow-hidden rounded-xl bg-cover bg-center bg-no-repeat p-10 shadow-lg" data-alt="Dynamic shot of a high-performance car engine with dramatic lighting" style='background-image: linear-gradient(to top, rgba(0, 0, 0, 0.8) 0%, rgba(0, 0, 0, 0) 60%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuCf-5KP6sNFdYmqd9-HfnmODMzKkLshVvu0BiGHBvEuG5Xtihl_xHf2qtT6nTENidfDmMSC3V_R1U6TTKztkJ7-DlLna-r0pRNVyRrK8m9AegmXvjHLIEOpj3MIKJ5Lh6bCPqMyLvW3tQuCdgcb1luzgX8HGpLMzN7G2i1YlkK87f8AdkoxYJksl5JMO5ABolJlunhsnEDl2Kq8M5xJ5yUBtOa6MRtqPQL6UMQGKMFwF6kCQ8LnDaYBQQ0UA7nOgPYmBoKlBW_1O2Q");'>
+<div class="flex max-w-xl flex-col gap-4 text-left">
+<h1 class="text-white text-5xl font-black leading-tight tracking-tighter">
+                                Performance Parts, Delivered.
+                            </h1>
+<h2 class="text-white/80 text-base font-normal leading-normal">
+                                Find the perfect fit for your vehicle from our premium selection.
+                            </h2>
+</div>
+<button class="mt-6 flex h-12 min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg bg-primary px-5 text-white text-base font-bold leading-normal tracking-wide transition-transform hover:scale-105">
+<span class="truncate">Shop Now</span>
+</button>
+</div>
+</section>
+<!-- SearchBar & Filters -->
+<section class="mx-auto -mt-16 max-w-5xl rounded-xl border border-white/10 bg-[#1a1a1a] p-4 shadow-2xl">
+<div class="grid grid-cols-1 gap-4 md:grid-cols-5">
+<div class="md:col-span-2">
+<label class="flex h-12 w-full flex-col">
+<div class="flex h-full w-full flex-1 items-stretch rounded-lg">
+<div class="flex items-center justify-center rounded-l-lg border-r-0 border-white/10 bg-[#2a2a2a] pl-4 text-white/50">
+<span class="material-symbols-outlined">
+                                            search
+                                        </span>
+</div>
+<input class="form-input h-full w-full min-w-0 flex-1 resize-none overflow-hidden rounded-r-lg border-none bg-[#2a2a2a] px-4 text-base font-normal leading-normal text-white placeholder:text-white/50 focus:outline-0 focus:ring-2 focus:ring-primary focus:ring-inset" placeholder="Part name, SKU, keyword..."/>
+</div>
+</label>
+</div>
+<div class="md:col-span-3">
+<div class="flex h-full flex-wrap items-center gap-3">
+<button class="flex h-12 flex-1 basis-24 items-center justify-between gap-x-2 rounded-lg bg-[#2a2a2a] px-4 hover:bg-[#3a3a3a] transition-colors">
+<p class="text-sm font-medium text-white/80">Year</p>
+<span class="material-symbols-outlined text-white/50">
+                                        expand_more
+                                    </span>
+</button>
+<button class="flex h-12 flex-1 basis-24 items-center justify-between gap-x-2 rounded-lg bg-[#2a2a2a] px-4 hover:bg-[#3a3a3a] transition-colors">
+<p class="text-sm font-medium text-white/80">Make</p>
+<span class="material-symbols-outlined text-white/50">
+                                        expand_more
+                                    </span>
+</button>
+<button class="flex h-12 flex-1 basis-24 items-center justify-between gap-x-2 rounded-lg bg-[#2a2a2a] px-4 hover:bg-[#3a3a3a] transition-colors">
+<p class="text-sm font-medium text-white/80">Model</p>
+<span class="material-symbols-outlined text-white/50">
+                                        expand_more
+                                    </span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Category Section -->
+<section class="py-16">
+<h2 class="text-white text-3xl font-bold tracking-tight px-4 pb-6">Shop By Category</h2>
+<div class="grid grid-cols-2 gap-6 md:grid-cols-4 lg:grid-cols-5">
+<a class="group flex flex-col items-center gap-3 rounded-lg p-4 transition-colors hover:bg-white/5" href="#">
+<div class="flex aspect-square w-full items-center justify-center rounded-lg bg-[#1a1a1a] shadow-md">
+<img alt="3D render of an engine block" class="h-24 w-24 object-contain transition-transform group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBf5uyAjj8ZrnlPpnZMaNNPW3Lj9oamJt0HRKNJABESHkH-US0nUdB_8ADdO0RQk0s4KzGKdQPWBBZZfgt-SFOVWA-wWfk-eMblkBe3_qWvMMfAuG1Mdb7OIhB8K8MZdr44xEd7eB0-ajQDxtprSWpamdoXpUIF6UzABDC7AuU41gIZC64fq5daPpKrkh4VGIai6lGrLsnLL6Nj1XokZY0w6KR9to3oKWIzPiWxe-Cg3ArpuszKvn933UyB4A6EKfYPf6PxJHAQ2fk"/>
+</div>
+<p class="text-sm font-semibold text-white">Engine Parts</p>
+</a>
+<a class="group flex flex-col items-center gap-3 rounded-lg p-4 transition-colors hover:bg-white/5" href="#">
+<div class="flex aspect-square w-full items-center justify-center rounded-lg bg-[#1a1a1a] shadow-md">
+<img alt="3D render of a brake disc and caliper" class="h-24 w-24 object-contain transition-transform group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBICfhLM6ZZlyR9RE6laCPGj7_YhBf3gzyhX9paqNYfnMTbTjEj9vw1vkOrhxvshRTr9m2qPDpGHCw5hcGlmqnqv_0SdgB12b0TrJlDGf6GgFtfUO7rRztnoay_UOfLbPZsfPJKbODgqKmyhWy_LV2ODck8VP_-O4OFBr2xkhYJvtg1OSKBmxjXSY9Jasv9-VStFu26863flrId8f1XM0HtqV-YoC3c5V7v0b6Fyup8kJjWyV7BJGtVD2ulswaPtKJ3M7WyTFmrfxk"/>
+</div>
+<p class="text-sm font-semibold text-white">Brake Systems</p>
+</a>
+<a class="group flex flex-col items-center gap-3 rounded-lg p-4 transition-colors hover:bg-white/5" href="#">
+<div class="flex aspect-square w-full items-center justify-center rounded-lg bg-[#1a1a1a] shadow-md">
+<img alt="3D render of a car suspension strut" class="h-24 w-24 object-contain transition-transform group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC4C993DMSbl1C56NUwErhmzDunV0pnOcnxHUbj3_1PuBPOqU5ZuXHTu4hlpZ_Fqf16aOjCGiHUoivlaeS2KP9Z1jU8apFpx4pV3hXPmKs2124CNgDx8jZgvwqE-Jwi_OUE4Nm2Ftn2g9N0Dfa_XrsOr4RVscpmPwaZUrM0UexIeX4CgkdIgWHuZKKTHFlxV0ihwex5JSpaCrfHpcDxp2CNx_BtN5nk-3zu4U2WT2K5vG56j2zYFg2bHV896mTRfjQmVIZYQSYvsj8"/>
+</div>
+<p class="text-sm font-semibold text-white">Suspension</p>
+</a>
+<a class="group flex flex-col items-center gap-3 rounded-lg p-4 transition-colors hover:bg-white/5" href="#">
+<div class="flex aspect-square w-full items-center justify-center rounded-lg bg-[#1a1a1a] shadow-md">
+<img alt="3D render of oil and fluid bottles" class="h-24 w-24 object-contain transition-transform group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBFSwl-BAZ133eib3lA76lVWMPmwhA0tBMCNqZh3-SfnCFUucIXD7bwISOCOdbDSHG0CB1vn-8YI1pbCxFJLtpz6dpxeglDEiQUeDlIGvTLAasqvhKajmALKSbtvxdzhsR_aJXUgvC_tSWu2uQ0l1mZS8f9rF7nPQMs_37yrie50bZYY6FTljjLE8x_cV2Fg-o-xK5DAAlcpCfEvppg_mZjYeBWkh9cA5Fi4p5Vngv7N1DHbNJHmYhvZjb7-WcI7jbgwsOq28dv8Og"/>
+</div>
+<p class="text-sm font-semibold text-white">Oils &amp; Fluids</p>
+</a>
+<a class="group flex flex-col items-center gap-3 rounded-lg p-4 transition-colors hover:bg-white/5" href="#">
+<div class="flex aspect-square w-full items-center justify-center rounded-lg bg-[#1a1a1a] shadow-md">
+<img alt="3D render of a car air filter" class="h-24 w-24 object-contain transition-transform group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD0IjsQfBdU3kqcPeyy9dgojkBm5ZsrzAuKc-oNHrmVZg26-7RZNlNLcdt4E6uB8avUO6jxjx5bjqwuyBLa8Z2cCRnJLWoX3F8xPwBY9_mHE5khYfkzKkmGvXJJN8O1G5hZkTAVsRAWGZgVvktZ_2n61KdYm9WJhfaCT1OQwPSLQR8rIF7QPQ8jA9GVfQODyCEV1k6XDrMhzx623DEuyUrfKgNDU9RIEi3YHOpE25B6ftcQZeDmhOIkp8C2SgWl26ScJ3yXdKSO21s"/>
+</div>
+<p class="text-sm font-semibold text-white">Filters</p>
+</a>
+</div>
+</section>
+<!-- Featured Products Section -->
+<section class="pb-16">
+<h2 class="text-white text-3xl font-bold tracking-tight px-4 pb-6">Bestsellers</h2>
+<div class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
+<!-- Product Card 1 -->
+<div class="flex flex-col overflow-hidden rounded-xl border border-white/10 bg-[#1a1a1a] shadow-lg transition-transform hover:-translate-y-1">
+<div class="relative bg-black/20">
+<img class="aspect-[4/3] w-full object-cover" data-alt="High-performance turbocharger with a polished finish" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCBnJe-OzvFczrhZHMnyoOHURrIBST6k2k75aZgjtXP1TzHrWecvZsUxLY-KxDw_Ei2N8_YwhmvjI3bYp5LxgKWekUZViavZl1jwhyImMfqkD_L2lC_fHFTPcUCy3EYqTZnd27v2boroXj52uEdRpQuwaCBLKEP01WhlC1xnYOF3sCwl8mL3JiBBo7n8BLms8Bl0lYSWQjEmqE_nOQruAAZSgZUN9jrdeJsFNwwWHrMiExCE3OAGFAm0DKYOQDBmTr0pEvCBZAT-I4"/>
+<div class="absolute top-2 right-2 rounded-full bg-primary/20 px-3 py-1 text-xs font-bold text-primary backdrop-blur-sm">SALE</div>
+</div>
+<div class="flex flex-1 flex-col p-4">
+<h3 class="flex-1 font-bold text-white">Performance Turbocharger Kit</h3>
+<p class="text-sm text-white/60">Universal T3/T4 Hybrid</p>
+<div class="mt-4 flex items-center justify-between">
+<p class="text-xl font-black text-white">$499.99</p>
+<button class="flex h-10 items-center justify-center rounded-lg bg-primary px-4 text-sm font-bold text-white transition-opacity hover:opacity-80">Buy</button>
+</div>
+</div>
+</div>
+<!-- Product Card 2 -->
+<div class="flex flex-col overflow-hidden rounded-xl border border-white/10 bg-[#1a1a1a] shadow-lg transition-transform hover:-translate-y-1">
+<div class="relative bg-black/20">
+<img class="aspect-[4/3] w-full object-cover" data-alt="Set of four sport brake calipers painted in red" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAQUO2fOHiFgcZUGtPMfNmwNNQkO7KENYtdB20NH9bz0jxOpipo_u30Ja25tXJ0Te74MchAwLNQW6-VZKAgFUUZYZOV2s5E0SDGAVeumy-wAE8Dai612qm21Uz4l4hS8TBh8Cz05lj5McRmlO_AZu6_xNKv_WHk51PXE1kqpQ1dRQwJOJj2XfOJAHvVq2BTp7TCc6bXbWUtXRxuclTsTIIRmqmQ30zGUypoL0uNnxwVSsiJoT1sBXU5987RraGgPOqfnpTzv97WT2A"/>
+</div>
+<div class="flex flex-1 flex-col p-4">
+<h3 class="flex-1 font-bold text-white">Sport Brake Caliper Set</h3>
+<p class="text-sm text-white/60">4-Piston Performance Upgrade</p>
+<div class="mt-4 flex items-center justify-between">
+<p class="text-xl font-black text-white">$780.00</p>
+<button class="flex h-10 items-center justify-center rounded-lg bg-primary px-4 text-sm font-bold text-white transition-opacity hover:opacity-80">Buy</button>
+</div>
+</div>
+</div>
+<!-- Product Card 3 -->
+<div class="flex flex-col overflow-hidden rounded-xl border border-white/10 bg-[#1a1a1a] shadow-lg transition-transform hover:-translate-y-1">
+<div class="relative bg-black/20">
+<img class="aspect-[4/3] w-full object-cover" data-alt="Adjustable coilover suspension kit with red springs" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBMZR0Js_1zL8mH_TqYeRw-uQr5kkNFJE_bZTcaVrq0mQ-yH919GcQ9oGo1h--y1oq1o8aKzhicXXR8aVdDmB1_nEm4Vht7t2HFpWlLblen6UAC3iTQN_a39_VbCSdDVAbLsYVFCca5HFKeoiWtyMTFuLpnh3CvqmRd0sz0XbutSQAtrBw9n7o8CdpAzrpdxDCDQMxEYAL9-tuxWTNFxGQuOkMdp5gEAM-syxgpQ4o9vBGDV9pUkqa-yi1luWyEMYWoEfoSqrJAhfw"/>
+</div>
+<div class="flex flex-1 flex-col p-4">
+<h3 class="flex-1 font-bold text-white">Adjustable Coilover Kit</h3>
+<p class="text-sm text-white/60">Street/Track Performance</p>
+<div class="mt-4 flex items-center justify-between">
+<p class="text-xl font-black text-white">$1,250.50</p>
+<button class="flex h-10 items-center justify-center rounded-lg bg-primary px-4 text-sm font-bold text-white transition-opacity hover:opacity-80">Buy</button>
+</div>
+</div>
+</div>
+<!-- Product Card 4 -->
+<div class="flex flex-col overflow-hidden rounded-xl border border-white/10 bg-[#1a1a1a] shadow-lg transition-transform hover:-translate-y-1">
+<div class="relative bg-black/20">
+<img class="aspect-[4/3] w-full object-cover" data-alt="Carbon fiber cold air intake system" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAvG_tCaGYhICgJEI-3B7-aSaQA5vDwO0bU0Xo2yx7KFRXmvR6aWrKEcbN2msbDi5Xu0O28s538y7Ee8SG0YW55JdYaZMq_xjcYJ6btt28HHOtXs9fT0O_7n-pylrJf0NukFsVntfn4AGcaW8kLWvRmsM9gWeCJqN3xtKjzB8cW83jMlP__szDavJdYyHArT4cRoIcbvt6YGNtJrLP0oDZ_g3yU-sLeY6EjbZ5Ez6wmxXn3HWdK6dJPAY_A2OVvnnLKqqdNFKuQ01E"/>
+<div class="absolute top-2 right-2 rounded-full bg-blue-500/20 px-3 py-1 text-xs font-bold text-blue-400 backdrop-blur-sm">NEW</div>
+</div>
+<div class="flex flex-1 flex-col p-4">
+<h3 class="flex-1 font-bold text-white">Carbon Cold Air Intake</h3>
+<p class="text-sm text-white/60">Maximum Airflow &amp; Power</p>
+<div class="mt-4 flex items-center justify-between">
+<p class="text-xl font-black text-white">$349.99</p>
+<button class="flex h-10 items-center justify-center rounded-lg bg-primary px-4 text-sm font-bold text-white transition-opacity hover:opacity-80">Buy</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+</div>
+</main>
+<!-- Footer -->
+<footer class="mt-auto bg-black/50 py-12 px-4">
+<div class="mx-auto max-w-7xl">
+<div class="grid grid-cols-2 gap-8 md:grid-cols-4">
+<div class="col-span-2 md:col-span-1">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary" style="font-size: 28px;">
+                                directions_car
+                            </span>
+<h2 class="text-white text-lg font-bold">Auto Parts Shop</h2>
+</div>
+<p class="mt-4 text-sm text-white/60">Your one-stop shop for high-quality performance auto parts.</p>
+</div>
+<div>
+<h4 class="font-bold text-white">Shop</h4>
+<ul class="mt-4 space-y-2 text-sm">
+<li><a class="text-white/60 hover:text-white" href="#">Engine</a></li>
+<li><a class="text-white/60 hover:text-white" href="#">Brakes</a></li>
+<li><a class="text-white/60 hover:text-white" href="#">Suspension</a></li>
+<li><a class="text-white/60 hover:text-white" href="#">Brands</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold text-white">Customer Service</h4>
+<ul class="mt-4 space-y-2 text-sm">
+<li><a class="text-white/60 hover:text-white" href="#">Contact Us</a></li>
+<li><a class="text-white/60 hover:text-white" href="#">Shipping Policy</a></li>
+<li><a class="text-white/60 hover:text-white" href="#">Returns</a></li>
+<li><a class="text-white/60 hover:text-white" href="#">FAQ</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold text-white">Follow Us</h4>
+<p class="mt-4 text-sm text-white/60">Stay updated with our latest products and offers.</p>
+<!-- Social icons can be added here -->
+</div>
+</div>
+<div class="mt-12 border-t border-white/10 pt-8 text-center text-sm text-white/50">
+                    © 2024 Auto Parts Shop. All Rights Reserved.
+                </div>
+</div>
+</footer>
+</div>
+</body></html>
